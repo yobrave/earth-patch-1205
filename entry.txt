@@ -1,0 +1,1 @@
+PATCH v2.0.4: WiFi now stays connected when you walk into another room. Regression: you are expected in that room.
